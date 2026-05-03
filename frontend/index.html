@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reflection / Rumination</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;500;600&family=Patrick+Hand&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #ece5d6;
+      font-family: "Quicksand", Arial, sans-serif;
+    }
+
+    canvas {
+      display: block;
+    }
+
+    input, button {
+      font-family: "Quicksand", Arial, sans-serif;
+      font-size: 14px;
+      transition:
+        opacity 2.2s ease,
+        filter 2.2s ease,
+        background 1.8s ease,
+        color 1.8s ease,
+        border 1.8s ease,
+        box-shadow 1.8s ease,
+        transform 0.25s ease;
+    }
+
+    input::placeholder {
+      color: rgba(80, 65, 45, 0.42);
+      transition:
+        color 1.8s ease,
+        opacity 1.8s ease;
+    }
+
+    input:disabled::placeholder {
+      color: rgba(80, 65, 45, 0.22);
+    }
+
+    button {
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(150, 125, 85, 0.45);
+      background: rgba(255, 246, 190, 0.96);
+      color: #3d3525;
+      cursor: pointer;
+      font-family: "Quicksand", Arial, sans-serif;
+      font-weight: 600;
+    }
+
+    button:hover {
+      transform: translateY(-1px) rotate(-0.2deg);
+    }
+
+    button:disabled {
+      opacity: 0.42;
+      cursor: default;
+    }
+  </style>
+</head>
+
+<body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
